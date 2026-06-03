@@ -1,17 +1,20 @@
 # Chocolate Factory Management System
 
 ## Description
-A system developed to manage chocolate factory operations.
+A MERN Stack application designed to streamline chocolate factory management processes.
 
-## Technologies Used
-- Java
-- MySQL
-- HTML/CSS
+## Tech Stack
+- MongoDB
+- Express.js
+- React.js
+- Node.js
 
-## Features
-- Inventory Management
-- Order Management
+## Key Features
+- Manage Products
+- Track Inventory
+- Process Orders
 - User Authentication
+- Responsive User Interface
 
-## Team Project
-SLIIT Academic Project
+## Project Type
+SLIIT Academic Group Project
